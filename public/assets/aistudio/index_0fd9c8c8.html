@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Umoja Online Events — discover, book and manage events.">
+  <title>Umoja Events | Your community, in one place</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="toast" class="toast" role="status"></div>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">U</span><span>umoja<span class="brand-light">events</span><small>TOGETHER IS BETTER</small></span></a>
+  <nav><a href="#discover">Discover</a><a href="#how">How it works</a><button class="text-btn" id="faqTop">FAQ & Help</button></nav>
+  <div class="top-actions"><span id="welcome" class="welcome"></span><button class="btn btn-outline hidden" id="myBookingsBtn" type="button">My bookings</button><button class="btn btn-outline hidden" id="adminJumpBtn" type="button">Admin panel</button><button class="btn btn-outline" id="loginOpen" type="button">Log in</button><button class="btn btn-primary" id="signupOpen" type="button">Create account</button><button class="btn btn-outline hidden" id="logoutBtn" type="button">Log out</button></div>
+  <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-copy"><div class="eyebrow"><span class="pulse"></span> GOOD PEOPLE. GREAT EXPERIENCES.</div>
+    <h1>Make room for<br><em>moments that matter.</em></h1>
+    <p>Find your people, discover what’s happening, and book your next unforgettable experience with Umoja.</p>
+    <div class="hero-actions"><a class="btn btn-primary btn-large" href="#discover">Explore events <span>↗</span></a><button class="btn btn-ghost btn-large" id="heroFaq">How it works <span>→</span></button></div>
+    <div class="social-proof"><div class="avatar-stack"><b>J</b><b>M</b><b>A</b><b>+</b></div><span><strong>Community starts here.</strong><br>Join events and meet new people.</span></div>
+  </div>
+  <div class="hero-art"><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-card card-back"><span>✦ COMMUNITY</span><b>Find your<br>kind of people.</b></div><div class="art-card card-front"><div class="art-image"><span>Umoja gathering</span><b>THE<br>GOOD<br>TOGETHER.</b></div><div class="art-card-foot"><span>MAKE MEMORIES</span><span>↗</span></div></div><div class="floating-note"><span>✳</span><div><b>Your next story</b><small>starts with a hello.</small></div></div></div>
+</section>
+
+<section class="stats-strip"><div><strong id="eventCount">06</strong><span>Curated events</span></div><div><strong>1 community</strong><span>Countless connections</span></div><div><strong>Easy booking</strong><span>From browse to confirmed</span></div><div class="stats-note">A little more togetherness<br><b>goes a long way.</b></div></section>
+
+<section class="section" id="discover">
+  <div class="section-heading"><div><div class="eyebrow">FIND YOUR NEXT EXPERIENCE</div><h2>What’s happening <em>around you?</em></h2><p>Something for every mood, every curious mind, every kind of crew.</p></div><button class="btn btn-outline" id="allEvents">View all events <span>→</span></button></div>
+  <div class="filters"><div class="search-wrap"><span>⌕</span><input id="searchEvents" placeholder="Search events, places or interests..."></div><div class="filter-pills" id="categoryFilters"><button class="filter active" data-category="All">All events</button><button class="filter" data-category="Community">Community</button><button class="filter" data-category="Music">Music</button><button class="filter" data-category="Learning">Learning</button><button class="filter" data-category="Wellness">Wellness</button></div></div>
+  <div class="event-grid" id="eventGrid"></div>
+</section>
+
+<section class="how-section" id="how"><div><div class="eyebrow">SIMPLE BY DESIGN</div><h2>Good things happen<br><em>in three steps.</em></h2><p>We’ve made joining an event as easy as showing up.</p><button class="btn btn-primary" id="howFaq">Got questions? Ask us <span>→</span></button></div><div class="steps"><article><span>01</span><div><h3>Discover</h3><p>Explore events by interest, date, or the kind of experience you’re after.</p></div><b>⌕</b></article><article><span>02</span><div><h3>Book your spot</h3><p>Choose an event, submit your booking, and follow the payment instructions.</p></div><b>↗</b></article><article><span>03</span><div><h3>Get verified. Show up.</h3><p>Admins verify submitted payments and your booking status updates in your account.</p></div><b>✓</b></article></div></section>
+
+<section class="account-section" id="account"><div class="section-heading"><div><div class="eyebrow">YOUR UMOJA SPACE</div><h2>Bookings, <em>at a glance.</em></h2><p>Sign in to see your reservations and payment status.</p></div></div><div id="accountContent" class="account-empty"><span>✳</span><h3>Your next experience is waiting.</h3><p>Log in or create an account to manage your bookings.</p><button class="btn btn-primary" id="accountLogin">Log in to your account</button></div></section>
+
+<section class="admin-section hidden" id="adminPanel"><div class="section-heading"><div><div class="eyebrow">ADMIN WORKSPACE</div><h2>Booking <em>control centre.</em></h2><p>Review payments and verify bookings using the participant’s name.</p></div><span class="admin-badge">ADMIN ACCESS</span></div><div class="admin-metrics" id="adminMetrics"></div><div class="table-wrap"><table><thead><tr><th>Participant</th><th>Event</th><th>Amount</th><th>Payment ref.</th><th>Payment</th><th>Booking</th><th>Action</th></tr></thead><tbody id="bookingRows"></tbody></table></div></section>
+</main>
+
+<footer><a class="brand footer-brand" href="#"><span class="brand-mark">U</span><span>umoja<span class="brand-light">events</span><small>TOGETHER IS BETTER</small></span></a><p>Bringing people together, one event at a time.</p><div><button class="text-btn" id="faqFooter">FAQs</button><span>© 2026 Umoja Events · Prototype</span></div></footer>
+
+<button class="faq-fab" id="faqFab" aria-label="Open Umoja chatbot"><span>✳</span><b>Ask Umoja</b></button>
+<aside class="chat-panel hidden" id="chatPanel"><div class="chat-head"><div><span class="chat-icon">✳</span><b>Umoja assistant</b><small>Here to help you find your way</small></div><button id="chatClose" aria-label="Close chat">×</button></div><div class="chat-messages" id="chatMessages"><div class="bot-msg">Hey there! 👋 I’m Umoja. Ask me about events, bookings, payments or anything you need help with.</div></div><div class="quick-questions"><button data-question="How do I book an event?">How to book?</button><button data-question="How do I pay?">Payment</button><button data-question="How is my booking verified?">Verification</button></div><form id="chatForm" class="chat-input"><input id="chatInput" placeholder="Type your question..." autocomplete="off"><button aria-label="Send message">➤</button></form></aside>
+
+<div class="modal hidden" id="authModal"><div class="modal-card"><button class="modal-close" data-close="authModal">×</button><div class="eyebrow">WELCOME TO UMOJA</div><h2 id="authTitle">Create your account</h2><p id="authSubtitle">A community of experiences is one step away.</p><form id="authForm"><label id="nameLabel">Full name<input id="authName" required placeholder="e.g. Amina Wanjiku"></label><label>Email address<input id="authEmail" type="email" required placeholder="you@example.com"></label><label>Password<input id="authPassword" type="password" minlength="6" required placeholder="At least 6 characters"></label><label id="roleLabel" class="hidden">Account type<select id="authRole"><option value="user">Event participant</option></select></label><button class="btn btn-primary btn-full" id="authSubmit">Create account</button></form><div class="modal-switch" id="authSwitch">Already have an account? <button class="text-btn">Log in</button></div><div class="demo-hint">Demo administrator login: <b>admin@umoja.demo</b> / <b>admin123</b>. New registrations create participant accounts.</div></div></div>
+
+<div class="modal hidden" id="bookingModal"><div class="modal-card"><button class="modal-close" data-close="bookingModal">×</button><div class="eyebrow">SAVE YOUR SPOT</div><h2>Book this <em>experience.</em></h2><div id="bookingEventInfo" class="booking-event-info"></div><form id="bookingForm"><label>Full name<input id="bookingName" required placeholder="Your name"></label><label>Email address<input id="bookingEmail" type="email" required placeholder="you@example.com"></label><label>Payment method<select id="paymentMethod"><option value="M-Pesa">M-Pesa</option><option value="Bank transfer">Bank transfer</option><option value="Pay at venue">Pay at venue</option></select></label><label>Payment reference (if already paid)<input id="paymentRef" placeholder="e.g. QAB12XYZ — optional"></label><div class="payment-note">After submitting, your booking will appear as <b>Pending verification</b>. An administrator will confirm your payment before your booking is marked verified.</div><button class="btn btn-primary btn-full">Submit booking</button></form></div></div>
+
+<div class="modal hidden" id="faqModal"><div class="modal-card faq-card"><button class="modal-close" data-close="faqModal">×</button><div class="eyebrow">A LITTLE HELP</div><h2>Frequently asked <em>questions.</em></h2><div class="faq-list">
+<details open><summary>How do I book an event?</summary><p>Create an account, choose an event, click Book your spot and submit your details. You can view your booking in Your Umoja Space.</p></details>
+<details><summary>How do I pay for an event?</summary><p>Use the payment method shown in the booking form. Enter your payment reference if you have one. This demo records the reference but does not process real payments.</p></details>
+<details><summary>When is my booking confirmed?</summary><p>Your booking remains pending until an administrator checks the payment and verifies it. You can then see the updated status in your account.</p></details>
+<details><summary>Can I book without paying immediately?</summary><p>Yes. Submit your booking and it will be marked pending. Follow the event organiser’s payment instructions to complete payment.</p></details>
+<details><summary>How do I contact support?</summary><p>Use the Ask Umoja chat assistant on this page. For this prototype, it responds to common questions locally.</p></details>
+</div><button class="btn btn-primary btn-full" id="faqChat">Still need help? Chat with Umoja</button></div></div>
+<script src="app.js"></script>
+</body></html>

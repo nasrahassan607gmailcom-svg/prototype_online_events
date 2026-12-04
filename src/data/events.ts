@@ -1,0 +1,178 @@
+import { Booking, UmojaEvent, UserAccount } from '../types';
+
+export const HERO_IMAGE = '/src/assets/images/hero_umoja_gathering_1796390072186.jpg';
+
+export const INITIAL_EVENTS: UmojaEvent[] = [
+  {
+    id: 'evt-supper-club',
+    title: 'Kilimani Courtyard Supper Club',
+    category: 'Community',
+    date: 'Sat, Dec 12',
+    time: '6:30 PM',
+    venue: 'Rooftop Terrace, Argwings Kodhek',
+    neighborhood: 'Kilimani',
+    priceKes: 2400,
+    spotsTotal: 28,
+    spotsTaken: 19,
+    host: 'Njeri & Kofi',
+    summary:
+      'A three-course seasonal dinner around one long table designed for unhurried conversation with neighbours and creatives.',
+    image: '/src/assets/images/event_community_supper_1796390072522.jpg',
+    imageAlt: 'Guests gathered around a candlelit rooftop communal dinner table under warm string lights',
+  },
+  {
+    id: 'evt-acoustic-soul',
+    title: 'Candlelight Acoustic Soul & Jazz',
+    category: 'Music',
+    date: 'Fri, Dec 18',
+    time: '7:30 PM',
+    venue: 'The Foundry Courtyard',
+    neighborhood: 'Westlands',
+    priceKes: 1800,
+    spotsTotal: 45,
+    spotsTaken: 34,
+    host: 'Sauti Collective',
+    summary:
+      'An intimate unplugged evening featuring Kenyan neo-soul vocalists, acoustic guitar sets, and warm courtyard acoustics.',
+    image: '/src/assets/images/event_acoustic_music_1796390072316.jpg',
+    imageAlt: 'Acoustic vocalist and guitarist performing under warm tungsten bulbs in a brick courtyard',
+  },
+  {
+    id: 'evt-design-clay',
+    title: 'Clay, Sketch & Spatial Design Lab',
+    category: 'Learning',
+    date: 'Sat, Dec 19',
+    time: '10:00 AM',
+    venue: 'Karen Makers Loft',
+    neighborhood: 'Karen',
+    priceKes: 2200,
+    spotsTotal: 16,
+    spotsTaken: 11,
+    host: 'Studio Kazi',
+    summary:
+      'A hands-on morning workshop exploring tactile stoneware forms, architectural sketching, and material craft.',
+    image: '/src/assets/images/event_design_workshop_1796390073260.jpg',
+    imageAlt: 'Small group of makers sketching and shaping ceramics around a sunlit birch workbench',
+  },
+  {
+    id: 'evt-sunrise-wellness',
+    title: 'Acacia Dawn Breathwork & Tea',
+    category: 'Wellness',
+    date: 'Sun, Dec 20',
+    time: '7:30 AM',
+    venue: 'Karura Garden Deck',
+    neighborhood: 'Gigiri',
+    priceKes: 1200,
+    spotsTotal: 20,
+    spotsTaken: 13,
+    host: 'Wambui Wellness',
+    summary:
+      'Guided morning breathwork and gentle grounding movement followed by single-origin Kenyan herbal tea on the forest deck.',
+    image: '/src/assets/images/event_sunrise_wellness_1796390073894.jpg',
+    imageAlt: 'Morning breathwork and herbal tea circle on a shaded timber garden deck',
+  },
+  {
+    id: 'evt-indie-cinema',
+    title: 'Open-Air Indie Film & Director Talk',
+    category: 'Community',
+    date: 'Tue, Dec 22',
+    time: '6:45 PM',
+    venue: 'GoDown Cultural Yard',
+    neighborhood: 'Industrial Area',
+    priceKes: 950,
+    spotsTotal: 60,
+    spotsTaken: 42,
+    host: 'Nairobi Reel Club',
+    summary:
+      'Evening courtyard screening of East African short documentaries followed by an open Q&A with the filmmakers.',
+    image: '/src/assets/images/event_film_conversation_1796390075359.jpg',
+    imageAlt: 'Outdoor evening film screening and panel talk in a brick cultural courtyard',
+  },
+  {
+    id: 'evt-story-salon',
+    title: 'Sunday Civic & Storytelling Salon',
+    category: 'Learning',
+    date: 'Sun, Dec 27',
+    time: '3:00 PM',
+    venue: 'Lavington Library Courtyard',
+    neighborhood: 'Lavington',
+    priceKes: 0,
+    spotsTotal: 35,
+    spotsTaken: 21,
+    host: 'Umoja Commons',
+    summary:
+      'An open-access afternoon salon on neighbourhood resilience, local archives, and community-led city building.',
+    image: null,
+    imageAlt: 'Editorial poster for Sunday Civic and Storytelling Salon',
+  },
+];
+
+export const INITIAL_USERS: UserAccount[] = [
+  {
+    id: 'usr-admin',
+    name: 'Zuri Mwangi',
+    email: 'admin@umoja.demo',
+    password: 'admin123',
+    role: 'admin',
+  },
+  {
+    id: 'usr-amina',
+    name: 'Amina Wanjiku',
+    email: 'amina@umoja.demo',
+    password: 'umoja123',
+    role: 'user',
+  },
+];
+
+export const INITIAL_BOOKINGS: Booking[] = [
+  {
+    id: 'bkg-101',
+    eventId: 'evt-supper-club',
+    eventTitle: 'Kilimani Courtyard Supper Club',
+    eventDate: 'Sat, Dec 12 · 6:30 PM',
+    eventVenue: 'Kilimani',
+    amountKes: 2400,
+    participantName: 'Amina Wanjiku',
+    participantEmail: 'amina@umoja.demo',
+    paymentMethod: 'M-Pesa',
+    paymentRef: 'SJ94K2LM8P',
+    paymentStatus: 'Submitted',
+    bookingStatus: 'Pending verification',
+    createdAt: '2026-12-03T14:20:00Z',
+  },
+  {
+    id: 'bkg-102',
+    eventId: 'evt-acoustic-soul',
+    eventTitle: 'Candlelight Acoustic Soul & Jazz',
+    eventDate: 'Fri, Dec 18 · 7:30 PM',
+    eventVenue: 'Westlands',
+    amountKes: 1800,
+    participantName: 'Daniel Ochieng',
+    participantEmail: 'daniel.o@example.com',
+    paymentMethod: 'Bank transfer',
+    paymentRef: 'BNK-440219',
+    paymentStatus: 'Confirmed',
+    bookingStatus: 'Verified',
+    createdAt: '2026-12-02T11:05:00Z',
+  },
+  {
+    id: 'bkg-103',
+    eventId: 'evt-design-clay',
+    eventTitle: 'Clay, Sketch & Spatial Design Lab',
+    eventDate: 'Sat, Dec 19 · 10:00 AM',
+    eventVenue: 'Karen',
+    amountKes: 2200,
+    participantName: 'Miriam Muthoni',
+    participantEmail: 'miriam.m@example.com',
+    paymentMethod: 'M-Pesa',
+    paymentRef: 'TL28P9WQ4R',
+    paymentStatus: 'Submitted',
+    bookingStatus: 'Pending verification',
+    createdAt: '2026-12-04T08:15:00Z',
+  },
+];
+
+export function formatKes(amount: number): string {
+  if (amount === 0) return 'Free';
+  return `KES ${amount.toLocaleString('en-KE')}`;
+}

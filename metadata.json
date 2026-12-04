@@ -1,0 +1,8 @@
+{
+  "name": "Remix Umoja Events",
+  "description": "Discover community gatherings, book your spot, and track verified event reservations in one place.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
